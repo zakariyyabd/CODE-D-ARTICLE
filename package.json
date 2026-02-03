@@ -1,0 +1,12 @@
+{
+  "name": "codes-article-sme-agadir",
+  "version": "1.0.0",
+  "description": "Gestion des codes articles - LES CODES D'ARTICLE SME AGADIR",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve ."
+  },
+  "dependencies": {
+    "serve": "^14.0.0"
+  }
+}
